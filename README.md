@@ -1,16 +1,30 @@
-## Hi there 👋
+# krvtsv corp. 🛠️
 
-<!--
-**platstarinum-prog/platstarinum-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+делаю сайты для бизнеса на react, next.js и typescript.
 
-Here are some ideas to get you started:
+## работы 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 5 am
+
+интернет-магазин одежды
+
+https://5-am.netlify.app/
+
+### lyzeum 167
+
+сайт для лицея
+
+https://lizeum167.netlify.app/
+
+## стек ⚡
+
+* typescript
+* react
+* next.js
+* tailwind css
+
+## контакты 📬
+
+telegram: @holdingtokens
+
+email: [krvtsvcorp@gmail.com](mailto:krvtsvcorp@gmail.com)
