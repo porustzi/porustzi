@@ -14,7 +14,7 @@ https://5-am.netlify.app/
 
 сайт для лицея
 
-lyzeum-167.netlify.app
+https://lyzeum-167.netlify.app
 
 ## стек ⚡
 
