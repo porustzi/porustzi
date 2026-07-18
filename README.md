@@ -29,4 +29,6 @@ telegram: @holdingtokens
 
 email: [krvtsvcorp@gmail.com](mailto:krvtsvcorp@gmail.com)
 
-https://krvtsv.pages.dev
+ https://krvtsvcorp.pp.ua
+ https://krvtsvcorp.pp.ua 
+ https://krvtsvcorp.pp.ua
