@@ -1,4 +1,4 @@
-# Hi, I'm Tim 👋
+# Hi👋
 
 **English:** Developer building websites, Telegram bots, and automation pipelines. Part of [krvtsv corp](https://krvtsvcorp.pp.ua) — a small web studio in Kyiv.  
 **Русский:** Разработчик: сайты, Telegram-боты и автоматизация. Часть [krvtsv corp](https://krvtsvcorp.pp.ua) — небольшой веб-студии в Киеве.
