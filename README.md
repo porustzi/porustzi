@@ -21,7 +21,6 @@
 | Project | Description | Link |
 |---------|-------------|------|
 | **[krvtsv](https://github.com/porustzi/krvtsv)** | Web studio site — services, cases, pricing | [krvtsvcorp.pp.ua](https://krvtsvcorp.pp.ua) |
-| **[canna-cookies](https://github.com/porustzi/canna-cookies)** | CBD e-commerce: catalog, cart, admin, Telegram order/courier bots | [canna-cookies.pages.dev](https://canna-cookies.pages.dev) |
 | **[leadgen](https://github.com/porustzi/leadgen)** | Lead gen SaaS: search → score → AI emails → Gmail API | — |
 | **[pm-livoberezhniy](https://github.com/porustzi/pm-livoberezhniy)** | Permanent makeup studio landing (Kyiv) | [pm-livoberezhniy.art](https://pm-livoberezhniy.art) |
 
